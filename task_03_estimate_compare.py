@@ -12,5 +12,4 @@ elif celsius < 100:   # от 1 до 99 °C
 else:                 # 100 °C и выше
     state = "Пар"
 
-
 print(f"{celsius} °C = {fahrenheit:.2f} °F, состояние: {state}")
